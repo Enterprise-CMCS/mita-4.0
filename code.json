@@ -1,0 +1,99 @@
+{
+  "name": "mita-4.0",
+  "version": "",
+  "description": "Static website for the Medicaid Information Technology Architecture (MITA) 4.0 framework, covering business, information, and technical architecture guidance for state Medicaid Enterprise Systems.",
+  "longDescription": "The MITA 4.0 static site publishes the Medicaid Information Technology Architecture 4.0 framework for State Medicaid Agencies and their partners. It includes the business, information, and technical architecture content, information architecture maturity criteria and data crosswalks, the implementation process, the companion guide, reference architectures, and downloadable templates. The site is plain HTML, CSS, and JavaScript with no build step and is published to GitHub Pages from the public folder.",
+  "status": "Beta",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "None",
+        "URL": ""
+      }
+    ],
+    "usageType": [
+      "openSource"
+    ],
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/mita-4.0",
+  "repositoryHost": "github.com/Enterprise-CMCS",
+  "repositoryVisibility": "public",
+  "homepageURL": "https://enterprise-cmcs.github.io/mita-4.0/",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 8439,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [
+    "web"
+  ],
+  "categories": [
+    "website-builder",
+    "knowledge-management"
+  ],
+  "softwareType": "standalone/web",
+  "languages": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "maintenance": "contract",
+  "contractNumber": [],
+  "SBOM": "https://github.com/Enterprise-CMCS/mita-4.0/network/dependencies",
+  "relatedCode": [
+    {
+      "name": "mita-mgb",
+      "URL": "https://github.com/Enterprise-CMCS/mita-mgb",
+      "isGovernmentRepo": true
+    },
+    {
+      "name": "mita-ssa-tool",
+      "URL": "https://github.com/Enterprise-CMCS/mita-ssa-tool",
+      "isGovernmentRepo": true
+    }
+  ],
+  "reusedCode": [],
+  "partners": [],
+  "date": {
+    "created": "2026-01-09T18:09:06Z",
+    "lastModified": "2026-06-12T16:35:02Z",
+    "metadataLastUpdated": "2026-12-11T20:30:00Z"
+  },
+  "tags": [
+    "mita",
+    "mita-4.0",
+    "medicaid",
+    "enterprise-architecture",
+    "static-site",
+    "github-pages"
+  ],
+  "contact": {
+    "email": "MITAGovBoard@cms.hhs.gov",
+    "name": "MITA Governance Board"
+  },
+  "feedbackMechanism": "https://github.com/Enterprise-CMCS/mita-4.0/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "website",
+  "userInput": false,
+  "fismaLevel": "low",
+  "group": "CMS/CMCS",
+  "projects": [
+    "MITA"
+  ],
+  "systems": [],
+  "subsetInHealthcare": [
+    "medicaid",
+    "policy"
+  ],
+  "userType": [
+    "government"
+  ],
+  "maturityModelTier": 1
+}
